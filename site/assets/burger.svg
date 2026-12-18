@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+<ellipse cx='22' cy='59' rx='6' ry='3.5' fill='#d9863f'/>
+<ellipse cx='42' cy='59' rx='6' ry='3.5' fill='#d9863f'/>
+<rect x='9' y='44' width='46' height='13' rx='6.5' fill='#f2a94e' stroke='#a06a2c' stroke-width='2.5'/>
+<path d='M10 30 Q10 9 32 9 Q54 9 54 30 L54 31 Q54 34 50 34 L14 34 Q10 34 10 31 Z' fill='#f6bd63' stroke='#a06a2c' stroke-width='2.5'/>
+<ellipse cx='24' cy='18' rx='2.6' ry='1.6' fill='#fff3d6'/>
+<ellipse cx='34' cy='14' rx='2.6' ry='1.6' fill='#fff3d6'/>
+<ellipse cx='43' cy='20' rx='2.6' ry='1.6' fill='#fff3d6'/>
+
+<circle cx='24' cy='39' r='7' fill='#fff' stroke='#6b4a22' stroke-width='2'/>
+<circle cx='40' cy='39' r='7' fill='#fff' stroke='#6b4a22' stroke-width='2'/>
+<circle cx='25' cy='40' r='3' fill='#3a2a16'/>
+<circle cx='41' cy='40' r='3' fill='#3a2a16'/>
+<circle cx='26.2' cy='38.6' r='1' fill='#fff'/>
+<circle cx='42.2' cy='38.6' r='1' fill='#fff'/>
+<path d='M29 47 Q32 50 35 47' fill='none' stroke='#6b4a22' stroke-width='2' stroke-linecap='round'/>
+</svg>

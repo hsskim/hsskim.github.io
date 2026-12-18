@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>김희성 · hsskim</title>
+    <meta
+      name="description"
+      content="김희성이 AI와 함께 기획하고 만든 앱과 게임, 그 과정에서 배운 이야기."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:url" content="https://hsskim.github.io/" />
+    <meta property="og:title" content="김희성 · 기획하고 만드는 사람" />
+    <meta
+      property="og:description"
+      content="플리즈, Burger Game, Duey, 결정주사위. 일상에서 떠올린 아이디어를 앱과 게임으로 만든 이야기를 담았어요."
+    />
+    <meta property="og:image" content="https://hsskim.github.io/assets/share-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="김희성, 기획하고 만드는 사람. 캐리커처와 플리즈, Burger Game, Duey, 결정주사위 아이콘."
+    />
+    <link rel="icon" href="assets/logo.svg?v=2" />
+    <link rel="stylesheet" href="style.css?v=15" />
+    <script src="app.js?v=14" defer></script>
+  </head>
+  <body>
+    <main>
+      <div id="top">
+        <header>
+          <a class="brand" href="#top"
+            ><img width="32" src="assets/logo.svg?v=2" alt="" />hsskim</a
+          >
+          <div class="controls">
+            <div class="langs">
+              <button lang="ko" aria-label="한국어" aria-pressed="true">
+                KO</button
+              ><button lang="en" aria-label="English" aria-pressed="false">
+                EN
+              </button>
+            </div>
+            <button id="theme" aria-label="다크 모드">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"
+                /></svg
+              ><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"
+                />
+              </svg>
+            </button>
+          </div>
+        </header>
+        <div class="home">
+          <section class="profile">
+            <div class="portrait">
+              <img
+                class="avatar"
+                width="144"
+                height="144"
+                src="assets/portrait-v2.webp"
+                alt=""
+              />
+            </div>
+            <h1><span data-en="Heesung Kim">김희성</span></h1>
+            <a class="handle" href="https://github.com/hsskim">@hsskim</a>
+            <p>
+              <span
+                data-en="Planning, and Building Products."
+                >기획하고 만드는 사람</span
+              >
+            </p>
+            <nav>
+              <a
+                href="https://github.com/hsskim"
+                aria-label="GitHub"
+                title="GitHub"
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.06c-3.06.67-3.7-1.3-3.7-1.3-.5-1.27-1.22-1.6-1.22-1.6-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.98 1.68 2.57 1.2 3.2.92.1-.71.38-1.2.7-1.47-2.45-.28-5.02-1.22-5.02-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .93-.3 3.03 1.13a10.5 10.5 0 0 1 5.52 0c2.1-1.43 3.02-1.13 3.02-1.13.61 1.52.23 2.64.12 2.92.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.03 5.43.4.35.75 1.02.75 2.06v3c0 .3.2.64.76.53A11 11 0 0 0 12 1"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/hsskim/"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                ><svg viewBox="0 0 24 24" stroke="none">
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    style="stroke: none"
+                    d="M4 2h16q2 0 2 2v16q0 2-2 2H4q-2 0-2-2V4q0-2 2-2M5 9v10h3V9zm1.5-4.8a1.75 1.75 0 1 0 .01 3.5A1.75 1.75 0 0 0 6.5 4.2M10 9v10h3v-5q0-2.5 1.9-2.5 1.6 0 1.6 2.5v5h3v-6q0-4.3-3.6-4.3-2 0-3 1.7V9Z"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.threads.com/@hsskim"
+                aria-label="Threads"
+                title="Threads"
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    stroke-width="2.1"
+                    d="M20.5 8Q19 2 12 2 3.5 2 3.5 12T12 22c10 0 11.5-11 1-11-7 0-6 6.7-1.5 6.2 3.2-.3 4.1-3.1 3.6-7C14.7 6.5 10.2 6 8.5 8.4"
+                  /></svg
+              ></a>
+            </nav>
+          </section>
+          <div class="cards">
+            <a class="card c0" href="#please">
+              <div class="art">
+                <span class="card-sparkles" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+                <img src="assets/please-app-icon.webp" alt="" /><svg
+                  class="arrow"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M12 4v16m-7-7 7 7 7-7" />
+                </svg>
+              </div>
+              <div class="info">
+                <div class="row">
+                  <h2>Please!</h2>
+                  <small><span data-en="Released">출시 완료</span></small>
+                </div>
+                <div class="type">
+                  <span data-en="Shared to-dos · Co-created"
+                    >공유 할 일 앱 · 공동 제작</span
+                  >
+                </div>
+                <p>
+                  <span
+                    data-en="A place for the little requests that get lost in group chats."
+                    >채팅에 묻히기 쉬운 작은 부탁을 한곳에 모아 두는 앱.</span
+                  >
+                </p>
+              </div></a
+            >
+            <a class="card c1" href="#burger-game">
+              <div class="art">
+                <span class="card-sparkles" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+                <img src="assets/burger.svg" alt="" /><svg
+                  class="arrow"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M12 4v16m-7-7 7 7 7-7" />
+                </svg>
+              </div>
+              <div class="info">
+                <div class="row">
+                  <h2>Burger Game</h2>
+                  <small><span data-en="Released">출시 완료</span></small>
+                </div>
+                <div class="type">
+                  <span data-en="HTML5 puzzle">HTML5 퍼즐 게임</span>
+                </div>
+                <p>
+                  <span
+                    data-en="Find a route that collects the burger ingredients in the right order."
+                    >주문서에 적힌 순서대로 재료를 모을 길을 찾는 퍼즐.</span
+                  >
+                </p>
+              </div></a
+            >
+            <a class="card c2" href="#duey">
+              <div class="art">
+                <span class="card-sparkles" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+                <img src="assets/duey-app-icon.webp" alt="" /><svg
+                  class="arrow"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M12 4v16m-7-7 7 7 7-7" />
+                </svg>
+              </div>
+              <div class="info">
+                <div class="row">
+                  <h2>Duey</h2>
+                  <small><span data-en="Coming soon">출시 준비 중</span></small>
+                </div>
+                <div class="type">
+                  <span data-en="macOS menu bar app">macOS 메뉴 바 앱</span>
+                </div>
+                <p>
+                  <span
+                    data-en="A little robot in your menu bar tells you how much time is left before a deadline."
+                    >메뉴 바의 작은 로봇이 마감 전에 남은 시간을 알려줘요.</span
+                  >
+                </p>
+              </div></a
+            >
+            <a class="card c3" href="#decision-dice">
+              <div class="art">
+                <span class="card-sparkles" aria-hidden="true">
+                  <i></i><i></i><i></i>
+                </span>
+                <img src="assets/decision-dice-icon.webp" alt="" /><svg
+                  class="arrow"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M12 4v16m-7-7 7 7 7-7" />
+                </svg>
+              </div>
+              <div class="info">
+                <div class="row">
+                  <h2><span data-en="Decision Dice">결정주사위</span></h2>
+                  <small><span data-en="Planning">기획 중</span></small>
+                </div>
+                <div class="type">
+                  <span data-en="Toss mini app">토스 미니앱</span>
+                </div>
+                <p>
+                  <span
+                    data-en="A die for when you can’t decide what to eat."
+                    >‘오늘 뭐 먹지?’ 싶을 때 굴리는 주사위.</span
+                  >
+                </p>
+              </div></a
+            >
+          </div>
+        </div>
+        <a class="more" href="#please"
+          ><span data-en="Project stories">프로젝트 이야기</span
+          ><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+        ></a>
+      </div>
+      <div id="stories">
+        <article class="c0" id="please">
+          <div class="scene">
+            <div>
+              <div class="category">
+                <span data-en="Released">출시 완료</span>
+              </div>
+              <h2>Please!</h2>
+              <p>
+                <span
+                  data-en="A quick “Can you take out the recycling?” can easily get buried in a family group chat. But using a work to-do app for chores felt awkward."
+                  >가족 채팅방에 “오늘 분리수거 부탁해!”라고 남겨도 다른 대화에 금세 묻히곤 하죠. 그렇다고 업무용 할
+                  일 앱으로 집안일까지 챙기자니 어색했어요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="I co-created Please! so family, roommates, and friends could ask each other for small favors. It’s an everyday to-do app you can share with the people closest to you."
+                  >그래서 가족이나 룸메이트, 친구끼리 가볍게 부탁을 나눌 수 있는 플리즈를 공동 제작했어요. 가까운
+                  사람들과 함께 쓰는 일상 속 할 일 앱이에요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="You can send a heart to thank someone for helping out. Each finished task adds a piece of candy to a shared jar, so you can see all the little things you’ve done for each other."
+                  >부탁을 들어준 사람에게는 하트로 고마움을 전할 수 있어요. 끝난 일마다 함께 쓰는 캔디병에 캔디가
+                  하나씩 쌓여서, 서로 챙겨 준 일이 눈에 보여요.</span
+                >
+              </p>
+              <div class="please-links">
+                <a
+                  class="store-button"
+                  href="https://apps.apple.com/kr/app/id6806937598"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M17.1 12.5c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.2-2-3.9-2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-.9-1.8 0-3.5 1.1-4.5 2.7-1.9 3.3-.5 8.2 1.4 10.9.9 1.3 2 2.8 3.5 2.7 1.4-.1 1.9-.9 3.6-.9 1.7 0 2.2.9 3.7.9 1.5 0 2.5-1.4 3.4-2.7 1.1-1.5 1.5-3 1.5-3.1-.1 0-3.2-1.2-3.2-4.7zM14.3 4.8c.8-.9 1.3-2.2 1.2-3.4-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2.1-1.2 3.3 1.2.1 2.4-.6 3.2-1.5z"
+                    />
+                  </svg>
+                  <span class="store-label">
+                    <small data-en="Download on">다운로드</small>
+                    App Store
+                  </span>
+                </a>
+                <a
+                  class="store-button"
+                  href="https://play.google.com/store/apps/details?id=kr.please.app"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3.6 2.2c-.4.4-.6 1-.6 1.8v16c0 .8.2 1.4.6 1.8l.1.1 9-9v-.2l-9-9-.1.1z" fill="#34a853"
+                    />
+                    <path
+                      d="m15.7 15.9-3-3v-.2l3-3 .1.1 3.6 2c1 .6 1 1.5 0 2.1l-3.6 2-.1.1z" fill="#fbbc04"
+                    />
+                    <path
+                      d="m15.8 15.8-3.1-3.1-9.1 9.1c.5.5 1.3.5 2.1.1l10.1-6.1z" fill="#ea4335"
+                    />
+                    <path
+                      d="M15.8 9.7 5.7 3.6c-.8-.5-1.6-.4-2.1.1l9.1 9.1 3.1-3.1z" fill="#4285f4"
+                    />
+                  </svg>
+                  <span class="store-label">
+                    <small data-en="Download on">다운로드</small>
+                    Google Play
+                  </span>
+                </a>
+                <a
+                  class="please-website"
+                  href="https://please.yellodevs.space/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span data-en="Official website">플리즈 공식 사이트</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="media phone">
+              <div class="device">
+                <img
+                  class="floating-icon"
+                  src="assets/please-app-icon.webp"
+                  alt=""
+                />
+                <img
+                  src="assets/please-phone.webp"
+                  width="720"
+                  height="1484"
+                  alt="플리즈 앱의 가족 부탁 목록 화면"
+                  data-alt="Family requests in Please!"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+          <footer>
+            <a class="more" href="#burger-game"
+              ><span data-en="Burger Game">Burger Game</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+            ></a>
+          </footer>
+        </article>
+        <article class="c1" id="burger-game">
+          <div class="scene">
+            <div>
+              <div class="category">
+                <span data-en="Released">출시 완료</span>
+              </div>
+              <h2>Burger Game</h2>
+              <p>
+                <span
+                  data-en="When I was getting started with vibe coding, I wanted to make a puzzle you could pick up for a quick round, like Snake or Apple Game."
+                  >바이브 코딩을 막 시작했을 때, 스네이크 게임이나 사과 게임처럼 가볍게 즐길 수 있는 퍼즐을 직접
+                  만들어 보고 싶었어요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="So I made Burger Game! Play as a burger and eat the ingredients one by one. Follow the order on the ticket and watch out for traps."
+                  >그래서 버거 게임을 만들었습니다! 햄버거가 되어 재료를 하나씩 먹어보세요. 주문서에 적힌 순서대로
+                  재료를 먹으면서, 함정도 피해야 해요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="Try the ten stages I made by hand, then see how far you can go in Endless Mode! It’s completely free and there are no ads."
+                  >제가 직접 만든 스테이지 열 개, 그리고 끝없이 이어지는 무한 모드를 즐겨 보세요! 완전 무료고 광고도
+                  없답니다.</span
+                >
+              </p>
+              <a
+                class="play"
+                href="https://hsskim.github.io/burger-game/"
+                target="_blank"
+                rel="noopener"
+                ><span data-en="Play on desktop">PC에서 플레이</span>
+                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+              ></a>
+              <div class="keys">
+                <span data-en="Move with the arrow keys or WASD"
+                  >키보드 방향키 또는 WASD로 이동</span
+                >
+              </div>
+            </div>
+            <div class="media c1 promo">
+              <div class="promo-player">
+                <video
+                  id="burger-promo"
+                  width="1280"
+                  height="720"
+                  aria-label="Burger Game"
+                  controls
+                  muted
+                  playsinline
+                  preload="none"
+                  poster="assets/burger-game-promo-poster.webp"
+                >
+                  <source src="assets/burger-game-promo.mp4" type="video/mp4" />
+                </video>
+                <div class="promo-actions" hidden>
+                  <button class="promo-play" type="button" aria-controls="burger-promo">
+                    <span>
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5.5 19 12 8 18.5Z" />
+                      </svg>
+                      <span class="visually-hidden" data-en="Play video">영상 재생</span>
+                    </span>
+                    <span hidden>
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 6h3v12H8zm5 0h3v12h-3z" />
+                      </svg>
+                      <span class="visually-hidden" data-en="Pause video">영상 일시정지</span>
+                    </span>
+                  </button>
+                  <button
+                    class="promo-sound"
+                    type="button"
+                    aria-controls="burger-promo"
+                  >
+                    <span data-en="Turn sound on">소리 켜기</span>
+                    <span data-en="Turn sound off" hidden>소리 끄기</span>
+                  </button>
+                </div>
+                <label for="burger-promo-progress" class="visually-hidden" data-en="Video progress">영상 진행 위치</label>
+                <input
+                  id="burger-promo-progress"
+                  class="promo-progress"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="0"
+                  aria-controls="burger-promo"
+                  disabled
+                  hidden
+                />
+              </div>
+            </div>
+          </div>
+          <footer>
+            <a class="more" href="#duey"
+              ><span data-en="Duey">Duey</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+            ></a>
+          </footer>
+        </article>
+        <article class="c2" id="duey">
+          <div class="scene">
+            <div>
+              <div class="category">
+                <span data-en="Coming soon">출시 준비 중</span>
+              </div>
+              <h2>Duey</h2>
+              <p>
+                <span
+                  data-en="When I got caught up in an assignment or a task, I’d lose track of how much time I had left. By the time the deadline alert went off, it was too late to adjust."
+                  >과제나 일에 몰두하다 보면 남은 시간이 얼마나 되는지 감이 잘 안 왔어요. 마감이 되어서야 알림이
+                  울리면 하던 일을 조절할 여유도 없었고요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="I built Duey to remind you how much time you have left as a deadline approaches. It shows speech bubbles in the menu bar, then counts down the final five minutes second by second."
+                  >그래서 마감 전에 남은 시간을 여러 번 알려주는 Duey를 만들었어요. 메뉴 바에서 말풍선을 띄워주고,
+                  마지막 5분에는 초 단위로 남은 시간을 보여줘요.</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="You can keep typing even when a speech bubble pops up! Invite Duey, a little friend that keeps track of your deadlines, to your menu bar. Coming soon!"
+                  >말풍선이 떠도 타이핑이 끊기지 않아요! 여러분의 마감을 챙겨주는 똑똑한 친구 Duey를 메뉴 바에
+                  초대해 보세요. 곧 출시됩니다!</span
+                >
+              </p>
+            </div>
+            <div class="media c2 promo">
+              <div class="promo-player">
+                <video
+                  id="duey-promo"
+                  width="900"
+                  height="900"
+                  aria-label="Duey"
+                  controls
+                  muted
+                  playsinline
+                  preload="none"
+                  poster="assets/duey-promo-poster.webp"
+                >
+                  <source src="assets/duey-promo.mp4" type="video/mp4" />
+                </video>
+                <div class="promo-actions" hidden>
+                  <button class="promo-play" type="button" aria-controls="duey-promo">
+                    <span>
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 5.5 19 12 8 18.5Z" />
+                      </svg>
+                      <span class="visually-hidden" data-en="Play video">영상 재생</span>
+                    </span>
+                    <span hidden>
+                      <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M8 6h3v12H8zm5 0h3v12h-3z" />
+                      </svg>
+                      <span class="visually-hidden" data-en="Pause video">영상 일시정지</span>
+                    </span>
+                  </button>
+                </div>
+                <label for="duey-promo-progress" class="visually-hidden" data-en="Video progress">영상 진행 위치</label>
+                <input
+                  id="duey-promo-progress"
+                  class="promo-progress"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="0"
+                  aria-controls="duey-promo"
+                  disabled
+                  hidden
+                />
+              </div>
+            </div>
+          </div>
+          <footer>
+            <a class="more" href="#decision-dice"
+              ><span data-en="Decision Dice">결정주사위</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+            ></a>
+          </footer>
+        </article>
+        <article class="c3" id="decision-dice">
+          <div class="scene">
+            <div>
+              <div class="category">
+                <span data-en="Planning">기획 중</span>
+              </div>
+              <h2><span data-en="Decision Dice">결정주사위</span></h2>
+              <p>
+                <span
+                  data-en="I saw friends use random draws and spinning wheels to decide what to eat. When you’re stuck on an everyday decision, what if you could roll a die and make the choice a little more fun?"
+                  >친구들이 메뉴를 고르다가 사다리타기나 돌림판을 켜는 걸 봤어요. 일상에서 결정장애가 올 때, 좀 더
+                  재미있고 특별한 주사위를 굴릴 순 없을까요?</span
+                >
+              </p>
+              <p>
+                <span
+                  data-en="Releasing Please! on two app stores showed me how much time and work goes into publishing an app. This time, I’m preparing to build it as a Toss mini app so I can get the idea off the ground a little sooner."
+                  >플리즈를 두 앱 스토어에 출시하면서 배포에 시간과 손이 꽤 든다는 걸 알게 됐어요. 이번에는 토스
+                  미니앱으로 아이디어를 조금 더 빨리 실현해 보려고 준비 중이에요.</span
+                >
+              </p>
+            </div>
+            <div class="media c3 example">
+              <span class="demo-label" data-en="Web demo">웹 데모</span>
+              <img src="assets/decision-dice-icon.webp" alt="" loading="lazy" />
+              <strong aria-live="polite"
+                ><span data-en="What should I eat?">오늘 뭐 먹지?</span></strong
+              >
+              <button id="roll" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <path
+                    stroke-width="3"
+                    d="M8 8h.01M12 12h.01M16 16h.01"
+                  /></svg
+                ><span data-en="Roll the dice">주사위 굴리기</span>
+              </button>
+            </div>
+          </div>
+          <footer class="site-end">
+            <a class="more" href="#top"
+              ><span data-en="Back to top">맨 위로</span
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v16m-7-7 7 7 7-7" /></svg
+            ></a>
+            <small class="site-credit">© 2026 hsskim</small>
+          </footer>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
