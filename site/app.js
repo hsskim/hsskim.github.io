@@ -69,6 +69,17 @@ for (const button of languages)
   };
 renderLanguage(read("language") === "en" ? "en" : "ko");
 
+const dueySignup = document.querySelector("#duey-signup");
+const dueySignupOpen = document.querySelector("#duey-signup-open");
+const dueySignupEmail = document.querySelector("#duey-signup-email");
+
+dueySignupOpen.onclick = () => {
+  dueySignup.showModal();
+  dueySignupEmail.focus();
+};
+dueySignup.querySelector(".duey-signup-close").onclick = () => dueySignup.close();
+dueySignup.addEventListener("close", () => dueySignupOpen.focus({ preventScroll: true }));
+
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 function playPromo(video) {
